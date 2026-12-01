@@ -1,6 +1,6 @@
 # Amur Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 27 versions, from 2026-02-09 (latest in force: 2026-11-23) · <http://publication.pravo.gov.ru/documents/block/region28>
+Законы 2026 · 28 versions, from 2026-02-09 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region28>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -11,6 +11,8 @@
 | Закон № 13-ОЗ | [13-oz.md](13-oz.md) | 1 | 2026-11-12 |
 | Закон № 14-ОЗ | [14-oz.md](14-oz.md) | 1 | 2026-11-12 |
 | Закон № 15-ОЗ | [15-oz.md](15-oz.md) | 1 | 2026-11-23 |
+| Закон № 16-ОЗ | [16-oz.md](16-oz.md) | 1 | 2026-11-30 |
+| Закон № 17-ОЗ | [17-oz.md](17-oz.md) | 1 | 2026-11-30 |
 | Закон № 2-ОЗ | [2-oz.md](2-oz.md) | 1 | 2026-11-02 |
 | Закон № 3-ОЗ | [3-oz.md](3-oz.md) | 1 | 2026-11-12 |
 | Закон № 4-ОЗ | [4-oz.md](4-oz.md) | 1 | 2026-11-12 |
