@@ -6,6 +6,6 @@ How global-law watches every country's sources: [global-law WATCHING.md](https:/
 
 | Source | What is read | Folders | How often | Last read | State |
 | --- | --- | --- | --- | --- | --- |
-| [Amur Oblast: Official Internet Portal of Legal Information (region28)](http://publication.pravo.gov.ru/documents/block/region28) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-02 05:18 UTC | watched |
+| [Amur Oblast: Official Internet Portal of Legal Information (region28)](http://publication.pravo.gov.ru/documents/block/region28) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-03 05:14 UTC | watched |
 
 Sources are read within their robots.txt and terms, with pauses between requests.
