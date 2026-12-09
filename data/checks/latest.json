@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:15:52Z",
+ "generated": "2026-12-09T16:08:03Z",
  "latest": {
   "pravo-amur|russia/amur/acts": {
    "attempt": 1,
@@ -13,43 +13,25 @@
    },
    "census": {
     "checked": 1959,
-    "current": 1946,
+    "current": 1959,
     "gone": 0,
-    "held": 1946,
-    "newest_in_repo": "2026-11-30",
-    "pending": 13,
-    "repo": 1946,
+    "held": 1959,
+    "newest_in_repo": "2026-12-07",
+    "pending": 0,
+    "repo": 1959,
     "source_in_scope": 1959
    },
-   "check_id": "ru-pravo-amur-20261208T052058Z",
-   "commits": {
-    "count": 2,
-    "from": "c4db53a289ad18ef87bb2f99040fb5b3017c8866",
-    "to": "602c2f9693c70ac3f4dc10db4b9a9a4def8f4821"
-   },
+   "check_id": "ru-pravo-amur-20261209T151153Z",
+   "commits": null,
    "corpus": "russia/amur/acts",
    "error": null,
-   "finished": "2026-12-08T05:21:56Z",
+   "finished": "2026-12-09T15:12:39Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region28: 1959 law-type documents listed (every page read); 1946 held here; 13 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region28: 1959 law-type documents listed (every page read); 1959 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "2800202612070001",
-     "2800202612070002",
-     "2800202612070003",
-     "2800202612070004",
-     "2800202612070005",
-     "2800202612070006",
-     "2800202612070007",
-     "2800202612070008",
-     "2800202612070009",
-     "2800202612070010",
-     "2800202612070011",
-     "2800202612070016",
-     "2800202612070018"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -57,40 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "2800202612070001",
-     "2800202612070002",
-     "2800202612070003",
-     "2800202612070004",
-     "2800202612070005",
-     "2800202612070006",
-     "2800202612070007",
-     "2800202612070008",
-     "2800202612070009",
-     "2800202612070010",
-     "2800202612070011",
-     "2800202612070016",
-     "2800202612070018"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1959 law-type documents in block region28; newest published 2026-12-07",
    "source": "pravo-amur",
-   "started": "2026-12-08T05:20:58Z",
+   "started": "2026-12-09T15:11:53Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261208-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
