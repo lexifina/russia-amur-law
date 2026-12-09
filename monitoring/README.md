@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Amur Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-08 05:21 UTC, Amur Oblast: Official Internet Portal of Legal Information (region28): 13 addresses read; 13 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-09 15:12 UTC, Amur Oblast: Official Internet Portal of Legal Information (region28): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Amur Oblast: Official Internet Portal of Legal Information (region28)](http://publication.pravo.gov.ru/documents/block/region28) | `zakony-<year>/` | daily | 2026-12-08 05:21 UTC | changes found | watched |
+| [Amur Oblast: Official Internet Portal of Legal Information (region28)](http://publication.pravo.gov.ru/documents/block/region28) | `zakony-<year>/` | daily | 2026-12-09 15:12 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:11](checks/2026-12.md#ru-pravo-amur-20261209t151153z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:20](checks/2026-12.md#ru-pravo-amur-20261208t052058z) | pravo-amur | 13 | 13 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-amur-law/compare/c4db53a289ad...602c2f9693c7) |
 | [2026-12-07 05:22](checks/2026-12.md#ru-pravo-amur-20261207t052244z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:21](checks/2026-12.md#ru-pravo-amur-20261206t052114z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
