@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:08:03Z",
+ "generated": "2026-12-10T01:03:51Z",
  "latest": {
   "pravo-amur|russia/amur/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1959,
     "source_in_scope": 1959
    },
-   "check_id": "ru-pravo-amur-20261209T151153Z",
+   "check_id": "ru-pravo-amur-20261210T000310Z",
    "commits": null,
    "corpus": "russia/amur/acts",
    "error": null,
-   "finished": "2026-12-09T15:12:39Z",
+   "finished": "2026-12-10T00:04:06Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region28: 1959 law-type documents listed (every page read); 1959 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1959 law-type documents in block region28; newest published 2026-12-07",
    "source": "pravo-amur",
-   "started": "2026-12-09T15:11:53Z",
+   "started": "2026-12-10T00:03:10Z",
    "unexplained": 0,
    "update": {
     "parts": []
