@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Amur Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:04 UTC, Amur Oblast: Official Internet Portal of Legal Information (region28): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Amur Oblast: Official Internet Portal of Legal Information (region28): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-amur-20261226t210920z) | pravo-amur | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-amur-20261223t080412z) | pravo-amur | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:10](checks/2026-12.md#ru-pravo-amur-20261223t051018z) | pravo-amur | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:04](checks/2026-12.md#ru-pravo-amur-20261222t150410z) | pravo-amur | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:04](checks/2026-12.md#ru-pravo-amur-20261222t140416z) | pravo-amur | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-amur-20261222t130410z) | pravo-amur | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:13](checks/2026-11.md#ru-pravo-amur-20261129t051357z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:20](checks/2026-11.md#ru-pravo-amur-20261128t052056z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:12](checks/2026-11.md#ru-pravo-amur-20261127t051239z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:16](checks/2026-11.md#ru-pravo-amur-20261126t051648z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 05:14](checks/2026-11.md#ru-pravo-amur-20261125t051421z) | pravo-amur | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 12:37](checks/2026-11.md#ru-pravo-amur-20261124t123705z) | pravo-amur | 13 | 15 | 0 | 0 | 0 (0) | changes found | [4](https://github.com/lexifina/russia-amur-law/compare/1ae5fe96feb6...f78424b4e3fe) |
 
 ## Check it yourself
 
