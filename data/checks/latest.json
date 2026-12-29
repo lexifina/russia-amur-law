@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T21:11:38Z",
+ "generated": "2026-12-29T15:06:32Z",
  "latest": {
   "pravo-amur|russia/amur/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-amur-20261226T210920Z",
+   "check_id": "ru-pravo-amur-20261229T150409Z",
    "commits": null,
    "corpus": "russia/amur/acts",
    "error": "RuntimeError: russia-amur-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-26T21:09:21Z",
+   "finished": "2026-12-29T15:04:10Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-amur",
-   "started": "2026-12-26T21:09:20Z",
+   "started": "2026-12-29T15:04:09Z",
    "unexplained": 0,
    "verify": null
   }
